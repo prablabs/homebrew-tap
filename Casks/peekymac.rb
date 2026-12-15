@@ -1,6 +1,6 @@
 cask "peekymac" do
-  version "3.0.5,256"
-  sha256 "3c0ed3c9dd95fce4a26aea3e03ebca44cd10546ab6b58965e2470e5f3e8cc28c"
+  version "3.0.6,257"
+  sha256 "795409482c563ca384b78463000ffc040cb4215e8b1219ceeaa2b00e370f1792"
 
   url "https://peekymac.app/downloads/PeekyMac-#{version.csv.first}-#{version.csv.second}.zip"
   name "PeekyMac"
