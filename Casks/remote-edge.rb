@@ -1,6 +1,6 @@
 cask "remote-edge" do
-  version "0.6.16"
-  sha256 "d7bbacbbf077dcd85c2d87034ae23573041c9b5fed03de581d74777eefe9b60b"
+  version "0.6.17"
+  sha256 "b6678b3d3ba55f9841e34cc48594d987de6cc1cd3f5970de97b711b68f9dbc33"
 
   url "https://github.com/prablabs/remote-edge-releases/releases/download/mac-v#{version}/RemoteEdge-#{version}.zip",
       verified: "github.com/prablabs/remote-edge-releases/"
