@@ -1,8 +1,8 @@
 cask "peekymac" do
-  version "4.9.2,343"
-  sha256 "36316fd80c82db45ba2cfccb83e8510359a390f4cce158247eca71693e9a8c0c"
+  version "4.9.3,344"
+  sha256 "b33251f3d71d51865ded6c9871e0240646a015fcfab49afacb8a9921753fef23"
 
-  url "https://peekymac.app/downloads/PeekyMac-#{version.csv.first}-#{version.csv.second}.zip"
+  url "https://peekymac.app/downloads/PeekyMac-#{version.csv.first}-#{version.csv.second}.tar.xz"
   name "PeekyMac"
   desc "Know when Claude Code or Codex is waiting for you"
   homepage "https://peekymac.app/"
